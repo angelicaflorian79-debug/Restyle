@@ -1,0 +1,8 @@
+{
+  "name": "Restyle — Upcycling Textil a Medida",
+  "description": "Reinventa tu estilo con el polo que ya no usas. Co-creación, foto referencial, boceto previo y precios claros con tope.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
